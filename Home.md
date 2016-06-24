@@ -6,7 +6,7 @@ I'm trying to create something like that:
 
 For now, pool-prime.net use candypool daemon. The goal is to use "standard" primecoind daemon
 with a front-end which manage pool workers and forward to primecoind worker's requests.
-Worker's username should be a valid wallet address, and any password is required, to get
+Worker's username should be a valid wallet address (no password required) to get
 rewards in case of block discover.
 Requests about blocks and transactions are redirected to couchdb to avoid to overload
 primecoind server. The couchdb database is quite real-time maintained copy of primecoind database.

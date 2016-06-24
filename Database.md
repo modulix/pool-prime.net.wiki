@@ -4,7 +4,7 @@ Why couchDB ? Why not.
 Some nice links :
 * http://couchdb.pool-prime.net/xpm (global stats)
 * http://couchdb.pool-prime.net/xpm/c270d681bacc11dfc3b112090d84f92e9da13ba8b363a2e9bfd9d1af7d569e06
-  (works with block and trans hash)
+  (any block/trans by hash)
 * http://couchdb.pool-prime.net/xpm/_design/block/_view/by_height?limit=1&descending=true&include_docs=true
   (last block, works also with 'trans' in place of 'block')
 * http://couchdb.pool-prime.net/xpm/_design/block/_view/by_height?key=123456&include_docs=true

@@ -9,7 +9,7 @@ with a front-end which manage pool workers and forward to primecoind worker's re
 Worker's username should be a valid wallet address (no password required) to get
 rewards in case of block discover.
 Requests about blocks and transactions are redirected to couchdb to avoid to overload
-primecoind server. The couchdb database is quite real-time maintained copy of primecoind database.
+primecoind server. The couchdb database is quite real-time maintained (by xpm2couchdb) copy of primecoind database.
 
 1. xpm2couchdb: copy blocks and transactions from primecoind database to couchdb
 2. pool-prime: daemon acting as proxy (Should also be compatible with xpt protocol) in front of primecoind with

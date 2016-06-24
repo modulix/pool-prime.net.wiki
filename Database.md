@@ -12,7 +12,6 @@ Some nice links :
   (any block/trans by block heigt)
 * http://couchdb.pool-prime.net/xpm/_design/xpm/_view/by_date?startkey=[2014,0]&endkey=[2015,1]&group=true&group_level=2
   (infos by month for 2014 year)
+* http://couchdb.pool-prime.net/xpm/_design/xpm/_view/by_date?group=true&group_level=2 (all by month)
 
-Data are the same as given by primecoind server (getblock & decoderawtransaction).
-Stats by month http://couchdb.pool-prime.net/xpm/_design/xpm/_view/by_date?group=true&group_level=2
-...
+Data are the same as given by primecoind server (getblock & decoderawtransaction), copy is done by xpm2couchdb.py script. As soon as a new Primecoin block is created, couchDB is updated via a simple bash script (cf. bin/xpm2couchdb.sh).

@@ -13,7 +13,7 @@ primecoind server. The couchdb database is quite real-time maintained (by xpm2co
 
 1. xpm2couchdb: copy blocks and transactions from primecoind database to couchdb
 2. pool-prime: daemon acting as proxy (Should also be compatible with xpt protocol) in front of primecoind with
-passthrough for pool workers RPC requests but use couchdb for requests about old blocks.
+passthrough for pool workers RPC requests but use couchdb for requests about blocks and trans, transmiting to primecoind workers requests.
 3. WSGI:  Web site and API to access couchdb data
 
 I'm working on 1 and 3 parts, when achieved i will start to play with miners...
